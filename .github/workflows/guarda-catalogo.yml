@@ -1,0 +1,41 @@
+name: Trava do catálogo
+on:
+  push:
+    branches: [main]
+    paths: [dados.json]
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: catalogo-${{ github.ref }}
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 30
+          filter: blob:none
+          sparse-checkout: |
+            /dados.json
+            /.github
+          sparse-checkout-cone-mode: false
+      - name: Conferir e devolver o que sumiu
+        env:
+          ANTES: ${{ github.event.before }}
+          MENSAGEM: ${{ github.event.head_commit.message }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          case "$MENSAGEM" in *"[remover]"*) echo "remoção de propósito"; exit 0;; esac
+          git cat-file -e "$ANTES:dados.json" 2>/dev/null || ANTES=HEAD~1
+          git show "$ANTES:dados.json" > /tmp/antes.json || exit 0
+          mkdir -p /tmp/site/videos
+          git ls-tree -r --name-only HEAD videos | while read -r f; do : > "/tmp/site/$f"; done
+          rc=0; python3 .github/scripts/guarda_catalogo.py /tmp/antes.json dados.json /tmp/site || rc=$?
+          [ "$rc" = 0 ] && exit 0
+          [ "$rc" = 10 ] || exit "$rc"
+          git config user.name "Trava do catalogo"; git config user.email "actions@users.noreply.github.com"
+          git add dados.json; git commit -qm "Trava: devolve vídeos que sumiram do catálogo"
+          git pull -q --rebase origin "$GITHUB_REF_NAME"; git push -q origin "HEAD:$GITHUB_REF_NAME"
+          [ "$GITHUB_REF_NAME" = main ] && gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || true
