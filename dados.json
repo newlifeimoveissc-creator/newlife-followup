@@ -2,6 +2,1126 @@
  "versao": "1b60429ee3",
  "videos": [
   {
+   "slug": "sc_cachoeiras",
+   "dur": "1:00",
+   "titulo": "Cachoeira de SC mais alta que a do Iguaçu",
+   "resumo": "Compara a Garganta do Diabo, no Iguaçu, com o Salto Grande de Corupá, que cai 125 metros, e mostra outras cachoeiras de SC: a Cascata do Avencal, em Urubici, e a cascata de Urupema, que vira gelo nos dias mais frios. Termina lembrando que Itapema fica a umas duas horas de Corupá, com o mar na porta de casa.",
+   "dados": [
+    "Salto Grande, em Corupá: 125 metros de queda; a maior queda do Iguaçu não chega a 90",
+    "O Salto Grande é a última de 14 cachoeiras numa trilha só, no meio da Mata Atlântica",
+    "Cascata do Avencal, em Urubici: dá pra atravessar o cânion pedalando a 120 metros de altura",
+    "Em Urupema, a cascata vira gelo nos dias mais frios do inverno; Itapema fica a umas duas horas de Corupá"
+   ],
+   "cats": [
+    "lazer",
+    "familia",
+    "frio"
+   ],
+   "objecoes": [
+    "Além da praia, tem o que fazer morando em Itapema?",
+    "Dá pra curtir natureza e serra perto do litoral?",
+    "Santa Catarina é só praia?"
+   ],
+   "melhor": [
+    "Família que gosta de viajar e de natureza",
+    "Quem quer praia e serra perto de casa",
+    "Lead frio para puxar conversa leve"
+   ],
+   "msgs": [
+    {
+     "rot": "Curiosidade",
+     "t": "Oi, {nome}, tudo bom? Sabia que tem cachoeira em Santa Catarina mais alta que a maior queda do Iguaçu? O Salto Grande, em Corupá, cai 125 metros. Esse vídeo mostra essa e outras. Você conhecia?"
+    },
+    {
+     "rot": "Praia e serra",
+     "t": "{nome}, pra quem gosta de natureza, olha que legal: em Urupema tem uma cascata que vira gelo nos dias mais frios do inverno. E Itapema fica a umas duas horas de Corupá, com o mar na porta de casa. Curte esse tipo de passeio?"
+    },
+    {
+     "rot": "Família que viaja",
+     "t": "Fala, {nome}! Separei um vídeo bom pra planejar feriado em família: as cachoeiras de SC que pouca gente conhece, tem até cânion pra atravessar pedalando a 120 metros de altura, em Urubici. Vocês são de praia ou de serra?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Hoje é só uma curiosidade, sem papo de imóvel: qual é mais alta, a cachoeira do Iguaçu ou uma de Santa Catarina? A resposta tá nesse vídeo 😊 Você chutaria qual?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "Praia e serra",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo que eu achei bem bonito. Mostra umas cachoeiras de Santa Catarina que pouca gente conhece, tem uma em Corupá que cai 125 metros, mais alta que a do Iguaçu, sabia? E Itapema fica a umas duas horas de lá, com o mar na porta de casa. Dá uma olhada e me fala, você curte mais praia ou serra?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Olha, não é sobre negócio, tá? Vi um vídeo das cachoeiras de Santa Catarina e lembrei de te mandar. Tem até uma cascata que vira gelo no inverno, aqui no Brasil. Assiste quando der e depois me conta se você já conhecia alguma."
+    }
+   ],
+   "aviso": "A Rota das Cachoeiras de Corupá está fechada para visitação (a prefeitura conduz a concessão para reabrir), e o gelo em Urupema depende do frio. Não convide o cliente a visitar como se estivesse aberto.",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/sc_cachoeiras.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/sc_cachoeiras.jpg"
+  },
+  {
+   "slug": "bc_9_balsas_10_toneladas_virada",
+   "dur": "1:07",
+   "titulo": "A virada de BC: 9 balsas e mais de 10 t de fogos",
+   "resumo": "Mostra a montagem da virada de Balneário Camboriú: nove balsas que recebem grades e tubos de lançamento e só ganham os fogos depois da vistoria da Marinha. Serão mais de 10 toneladas e 15 minutos de queima, em sincronia com a roda-gigante. Termina lembrando que quase 4 em cada 10 turistas ficaram em imóvel alugado por temporada.",
+   "dados": [
+    "Nove balsas, a cerca de 400 metros da areia, disparando juntas com a contagem da roda-gigante",
+    "Mais de 10 toneladas de fogos: uma balsa e uma tonelada a mais que na virada passada",
+    "15 minutos de queima, numa virada com show da Shakira",
+    "Mais de 1 milhão de pessoas na última virada; 39,4% dos turistas do último verão ficaram em imóvel de temporada"
+   ],
+   "cats": [
+    "aluguel",
+    "lazer",
+    "valorizacao"
+   ],
+   "objecoes": [
+    "Imóvel em BC aluga bem na temporada?",
+    "BC é só movimento no fim de ano?",
+    "Vale ter um apartamento lá pra passar a virada?"
+   ],
+   "melhor": [
+    "Investidor que pensa em aluguel de temporada",
+    "Quem quer passar o Ano-Novo no litoral",
+    "Lead frio para puxar conversa sobre a virada"
+   ],
+   "msgs": [
+    {
+     "rot": "Temporada",
+     "t": "Oi, {nome}, tudo bom? Olha esse dado da virada em BC: no último verão, quase 4 em cada 10 turistas da cidade ficaram em imóvel alugado por temporada. E na última virada passaram mais de 1 milhão de pessoas por lá. Você já pensou em ter um apartamento pra temporada?"
+    },
+    {
+     "rot": "Virada no litoral",
+     "t": "{nome}, a virada de 2026 pra 2027 em Balneário Camboriú: mais de 10 toneladas de fogos, em nove balsas disparando juntas, e show da Shakira. Esse vídeo mostra a montagem. Você já passou um Ano-Novo por aqui?"
+    },
+    {
+     "rot": "Curiosidade",
+     "t": "Fala, {nome}! Sabia que as balsas dos fogos de BC só recebem os fogos depois da vistoria da Marinha? Por isso a montagem começa semanas antes. O vídeo é curtinho e mostra tudo. Achei que ia gostar!"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Sem compromisso nenhum: separei um vídeo da montagem dos fogos da virada de Balneário Camboriú, com 15 minutos de queima. Você já viu os fogos de lá de perto?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "Temporada",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo da virada de Balneário Camboriú. É coisa grande, viu? Nove balsas, mais de 10 toneladas de fogos. E o que eu acho mais interessante: no último verão, quase quatro em cada dez turistas da cidade ficaram em imóvel alugado por temporada. Quem tem apartamento lá entra nessa temporada junto. Faz sentido pra você?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? É rapidinho. Vi um vídeo da montagem dos fogos da virada de Balneário e quis te mandar. Tem balsa, tem vistoria da Marinha, quinze minutos de fogos. Não é cobrança nenhuma, tá? Assiste quando der e me conta, você já passou uma virada por aqui?"
+    }
+   ],
+   "aviso": "Números da prefeitura para a virada de 2026/27; depois de janeiro, fale da virada no passado. Não prometa renda de aluguel: o dado é de ocupação de turistas (Fecomércio SC).",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/bc_9_balsas_10_toneladas_virada.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/bc_9_balsas_10_toneladas_virada.jpg"
+  },
+  {
+   "slug": "austria_japao_dentro_de_sc",
+   "dur": "1:06",
+   "titulo": "Áustria e Japão sem sair de Santa Catarina",
+   "resumo": "Conta a chegada de 82 famílias do Tirol austríaco, em 1933, que fundaram Treze Tílias, o Tirol brasileiro, e a colônia japonesa de Frei Rogério, de onde saiu o alho Chonan e onde o Parque Sakura recebeu 3 mil mudas de cerejeira. Termina mostrando que SC segue recebendo quem vem de longe: Itapema foi de 45 mil para quase 76 mil moradores entre os censos.",
+   "dados": [
+    "Em 1933, 82 famílias do Tirol austríaco chegaram e fundaram Treze Tílias, o Tirol brasileiro",
+    "Em Frei Rogério, numa colônia criada pelo governo do estado, nasceu o alho Chonan, a primeira variedade nacional de alho roxo",
+    "O Parque Sakura recebeu 3 mil mudas de cerejeira",
+    "Itapema foi de 45.797 moradores (Censo 2010) para 75.940 (Censo 2022)"
+   ],
+   "cats": [
+    "cultura",
+    "familia",
+    "frio"
+   ],
+   "objecoes": [
+    "Como é viver em Santa Catarina?",
+    "Quem vem de fora se adapta bem em SC?",
+    "Itapema está crescendo mesmo?"
+   ],
+   "melhor": [
+    "Família que pensa em se mudar para SC",
+    "Cliente com origem europeia ou japonesa",
+    "Lead frio que gosta de história e curiosidade"
+   ],
+   "msgs": [
+    {
+     "rot": "Curiosidade",
+     "t": "Oi, {nome}, tudo bom? Sabia que dá pra ir à Áustria e ao Japão sem sair de Santa Catarina? Tem Treze Tílias, o Tirol brasileiro, e uma colônia japonesa em Frei Rogério. Esse vídeo conta a história. Você conhecia?"
+    },
+    {
+     "rot": "Quem vem de longe",
+     "t": "{nome}, Santa Catarina sempre foi lugar de quem veio de longe e criou raiz. E segue assim no litoral: Itapema foi de 45 mil para quase 76 mil moradores entre os dois últimos censos. A sua família veio de onde?"
+    },
+    {
+     "rot": "Mudança pra SC",
+     "t": "Fala, {nome}! Pra quem pensa em vir morar em SC, esse vídeo é bonito: conta como austríacos e japoneses chegaram aqui e criaram raiz, e mostra Itapema crescendo hoje. Você imagina sua família por aqui?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Hoje é só curiosidade, prometo: tem uma cidade em SC com casa alpina e floreira na janela, fundada por famílias do Tirol austríaco em 1933. O vídeo é curtinho 😊 Já tinha ouvido falar de Treze Tílias?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "Raiz em SC",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo bem curioso. Ele mostra que dá pra conhecer a Áustria e o Japão sem sair de Santa Catarina, sabe? Tem Treze Tílias, que é o Tirol brasileiro, e tem a colônia japonesa de Frei Rogério. E no fim mostra que isso continua, Itapema quase dobrou de moradores entre os censos. Me conta, a sua família veio de onde?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Olha, não é sobre imóvel, tá? Vi um vídeo sobre as famílias austríacas e japonesas que vieram pra Santa Catarina e achei bem legal. Tem até cerejeira florindo aqui no Planalto. Assiste quando der e depois me fala o que achou."
+    }
+   ],
+   "aviso": "Tema de imigração e origem: fale com carinho de todas as origens, sem comparar povos nem regiões. Use a pergunta 'sua família veio de onde?' como conversa, não como argumento de venda.",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/austria_japao_dentro_de_sc.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/austria_japao_dentro_de_sc.jpg"
+  },
+  {
+   "slug": "morro_do_encano_asfalto_itapema",
+   "dur": "1:03",
+   "titulo": "Asfalto novo no Morro do Encano, em Itapema",
+   "resumo": "Mostra a obra da estrada do Morro do Encano, o caminho pelo morro entre Itapema e Camboriú além da BR-101, que começou a receber a primeira camada de asfalto depois de detonação de rocha, alargamento e drenagem. O projeto prevê mirantes, áreas de escape, ciclofaixa e passagem de fauna. Termina com mais um caminho até Camboriú para quem mora em Itapema.",
+   "dados": [
+    "2 km de asfalto novo subindo o morro, no trecho de Itapema",
+    "Obra de R$ 9,8 milhões, com pista de mais de 10 metros de largura",
+    "Projeto prevê mirantes, áreas de escape, ciclofaixa com pedestres e passagens de fauna",
+    "Prefeitura prevê liberar uma parte em dezembro e concluir o trecho de Itapema no 1º semestre de 2027"
+   ],
+   "cats": [
+    "gestao",
+    "valorizacao",
+    "familia"
+   ],
+   "objecoes": [
+    "Itapema tem boa ligação com as cidades vizinhas?",
+    "A cidade está investindo em estrutura?",
+    "Qual bairro de Itapema fica melhor localizado?"
+   ],
+   "melhor": [
+    "Quem trabalha ou circula entre Itapema e Camboriú",
+    "Investidor que acompanha obras de infraestrutura",
+    "Família escolhendo bairro em Itapema"
+   ],
+   "msgs": [
+    {
+     "rot": "Infraestrutura",
+     "t": "Oi, {nome}, tudo bom? Itapema começou o asfalto da estrada do Morro do Encano, mais um caminho até Camboriú além da BR-101. São R$ 9,8 milhões de obra e pista com mais de 10 metros de largura. Já conhecia esse caminho?"
+    },
+    {
+     "rot": "Natureza",
+     "t": "{nome}, o mais curioso dessa obra em Itapema nem é o asfalto: o projeto prevê mirantes, ciclofaixa e passagens de fauna pra preservar a Mata Atlântica do morro. O vídeo mostra tudo. Você curte esse tipo de passeio?"
+    },
+    {
+     "rot": "Escolha do bairro",
+     "t": "Fala, {nome}! Com esse novo caminho pelo Morro do Encano, alguns bairros de Itapema ficam ainda mais perto de Camboriú. Quer que eu te mostre quais são?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Separei um vídeo curtinho, sem compromisso: 2 km de asfalto novo subindo um morro de Itapema, com mirante e ciclofaixa no projeto. Depois me conta o que achou?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "Novo caminho",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo de uma obra aqui de Itapema. É a estrada do Morro do Encano, um caminho pelo morro até Camboriú, além da BR. Começou o asfalto agora, e o projeto ainda prevê mirante, ciclofaixa e passagem pros bichos da mata. A prefeitura prevê terminar o trecho de Itapema no primeiro semestre de 2027. Dá uma olhada e me fala o que achou."
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? É rapidinho. Vi um vídeo de uma estrada nova subindo um morro aqui em Itapema, no meio da Mata Atlântica, e achei bem bonito. Não é cobrança nenhuma, viu? Assiste quando der. E aí, como andam os planos por aí?"
+    }
+   ],
+   "aviso": "Prazos são previsão da prefeitura; não prometa data de entrega. A via será só para veículos leves.",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/morro_do_encano_asfalto_itapema.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/morro_do_encano_asfalto_itapema.jpg"
+  },
+  {
+   "slug": "sc_fortalezas",
+   "dur": "0:57",
+   "titulo": "Fortaleza de SC mais velha que os EUA",
+   "resumo": "Conta que Portugal começou a erguer a Fortaleza de Anhatomirim em 1739, na entrada da Baía Norte de Florianópolis, quase 40 anos antes da independência dos Estados Unidos, e que ela fazia parte do Triângulo de Fogo. Mostra que Anhatomirim e Ratones estão na lista do Brasil para patrimônio mundial da UNESCO e termina com a escuna saindo de Governador Celso Ramos, a uns 45 minutos de Itapema.",
+   "dados": [
+    "A Fortaleza de Anhatomirim começou a ser erguida em 1739; os EUA declararam a independência em 1776",
+    "Anhatomirim, Ratones e Ponta Grossa formavam o Triângulo de Fogo, vigiando a mesma entrada",
+    "Anhatomirim e Ratones estão na Lista Indicativa do Brasil para Patrimônio Mundial da UNESCO",
+    "Uma das saídas de escuna pra Anhatomirim é Governador Celso Ramos, a uns 45 minutos de Itapema"
+   ],
+   "cats": [
+    "cultura",
+    "lazer",
+    "frio"
+   ],
+   "objecoes": [
+    "O que tem pra fazer perto de Itapema?",
+    "Santa Catarina tem história além da praia?",
+    "Dá pra fazer passeio bom de um dia saindo de Itapema?"
+   ],
+   "melhor": [
+    "Cliente que gosta de história e curiosidade",
+    "Família que procura passeio perto de casa",
+    "Lead frio para reabrir conversa"
+   ],
+   "msgs": [
+    {
+     "rot": "Curiosidade",
+     "t": "Oi, {nome}, tudo bom? O que é mais velho: os Estados Unidos ou uma fortaleza numa ilha de Santa Catarina? A fortaleza, por quase 40 anos! Esse vídeo conta a história. Você já tinha ouvido falar de Anhatomirim?"
+    },
+    {
+     "rot": "Passeio perto",
+     "t": "{nome}, olha que passeio bom: uma das saídas de escuna pra Fortaleza de Anhatomirim é Governador Celso Ramos, a uns 45 minutos de Itapema. E ela é candidata a patrimônio mundial da UNESCO. Curte esse tipo de passeio?"
+    },
+    {
+     "rot": "Família",
+     "t": "Fala, {nome}! Pra quem gosta de passeio com história, esse vídeo é ótimo: três fortalezas formavam o Triângulo de Fogo, vigiando a entrada da Baía Norte de Florianópolis. Seus filhos iam gostar de conhecer?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Sem papo de imóvel, prometo: tem uma fortaleza em SC que começou a ser erguida em 1739, antes de existir os Estados Unidos 😊 O vídeo é curtinho. Você sabia disso?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "História perto",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo bem curioso. Tem uma fortaleza numa ilha aqui de Santa Catarina, a de Anhatomirim, que começou a ser erguida em 1739, quase 40 anos antes da independência dos Estados Unidos. E ela está na lista do Brasil pra patrimônio mundial da UNESCO. Dá pra ir de escuna, a uns 45 minutos de Itapema. Me conta, você curte esse tipo de passeio?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Olha, não é sobre negócio, tá? Vi um vídeo de uma fortaleza aqui de Santa Catarina que é mais velha que os Estados Unidos, e achei que você ia gostar. Assiste quando der e depois me fala se já conhecia essa história."
+    }
+   ],
+   "aviso": "A narração diz que a escuna 'sai de Governador Celso Ramos'; a legenda diz que é 'uma das saídas'. Use a versão da legenda.",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/sc_fortalezas.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/sc_fortalezas.jpg"
+  },
+  {
+   "slug": "ponte_nova_itapema_aeroporto",
+   "dur": "1:04",
+   "titulo": "R$ 277 milhões em obras entre Itapema e o aeroporto",
+   "resumo": "Explica o pacote de obras na BR-101 entre Penha e Itajaí aprovado pela ANTT no Diário Oficial de dezembro, com uma ponte nova sobre o Rio Itajaí-Açu, no caminho até Navegantes, onde fica o aeroporto. Vem junto terceira faixa em cerca de 24 km, vias laterais, passarelas e um trevo redesenhado. Termina com o caminho do aeroporto ganhando estrutura para quem mora em Itapema.",
+   "dados": [
+    "R$ 277 milhões em obras, aprovadas pela ANTT no Diário Oficial de 08/12/2026",
+    "Ponte nova prevista sobre o Rio Itajaí-Açu, na travessia até Navegantes, onde fica o aeroporto",
+    "Terceira faixa nos dois sentidos em cerca de 24 km, vias laterais, passarelas e trevo da SC-412 redesenhado",
+    "Conclusão prevista entre 2030 e 2033"
+   ],
+   "cats": [
+    "valorizacao",
+    "exterior",
+    "gestao"
+   ],
+   "objecoes": [
+    "Itapema fica longe do aeroporto?",
+    "A região está recebendo investimento em estrutura?",
+    "Pra quem mora fora, é fácil chegar em Itapema?"
+   ],
+   "melhor": [
+    "Brasileiro que mora no exterior e chega de avião",
+    "Investidor que acompanha infraestrutura",
+    "Quem viaja com frequência"
+   ],
+   "msgs": [
+    {
+     "rot": "Quem mora fora",
+     "t": "Oi, {nome}, tudo bom? Pra quem mora fora e chega de avião: a ANTT aprovou R$ 277 milhões em obras na BR-101, com uma ponte nova no caminho de Itapema até o aeroporto de Navegantes. É a estrada da volta pra casa ganhando investimento. Faz sentido pra você?"
+    },
+    {
+     "rot": "Infraestrutura",
+     "t": "{nome}, olha essa notícia da região: terceira faixa nos dois sentidos em cerca de 24 km da BR-101, vias laterais, passarelas e um trevo redesenhado, com conclusão prevista entre 2030 e 2033. O vídeo mostra no mapa. Você acompanha essas obras?"
+    },
+    {
+     "rot": "Avião ou carro",
+     "t": "Fala, {nome}! Você vem pra Itapema de avião ou de carro? Esse vídeo mostra o pacote de obras na BR-101 entre Itapema e o aeroporto, com ponte nova sobre o Rio Itajaí-Açu. Achei que ia te interessar!"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Separei um vídeo curtinho, sem compromisso: R$ 277 milhões em obras no caminho de Itapema até o aeroporto. Depois me conta o que achou?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "Caminho do aeroporto",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo sobre uma obra grande aqui na região. A ANTT aprovou um pacote de 277 milhões na BR-101, com uma ponte nova sobre o rio Itajaí-Açu, bem no caminho de Itapema até o aeroporto de Navegantes. A previsão é terminar entre 2030 e 2033. Pra quem mora fora, é a estrada da volta pra casa ganhando estrutura, né? Me fala o que achou."
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? É rapidinho, não é cobrança nenhuma. Vi uma notícia de obra nova no caminho de Itapema até o aeroporto e lembrei de você. Assiste o vídeo quando der. E aí, como andam os planos?"
+    }
+   ],
+   "aviso": "Valores estimados e provisórios; a ponte aparece no vídeo em posição ilustrativa, porque o projeto ainda não foi divulgado. Não prometa prazo: as obras começam em até 18 meses depois do aditivo.",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/ponte_nova_itapema_aeroporto.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/ponte_nova_itapema_aeroporto.jpg"
+  },
+  {
+   "slug": "shakira_palco_maior_copacabana",
+   "dur": "1:08",
+   "titulo": "Palco da Shakira em BC maior que o de Copacabana",
+   "resumo": "Mostra o palco da Shakira na virada de Balneário Camboriú, que segundo o produtor fica maior que o de Copacabana: altura de um prédio de 8 andares e mais de 600 m² de telão. Segundo a produção, é o primeiro show de Réveillon da carreira dela, com área gratuita de mais de 77 mil m². Termina com quem tem apartamento de frente pro mar assistindo aos fogos da varanda.",
+   "dados": [
+    "Palco com altura de um prédio de 8 andares e mais de 600 m² de LED",
+    "Segundo a produção, a primeira virada de ano da carreira da Shakira vai ser em BC",
+    "Quem não tiver ingresso assiste de graça, numa área aberta de mais de 77 mil m²",
+    "Uma virada comum já leva cerca de 1 milhão à Praia Central; a prefeita estima de 1,5 a 2 milhões nesta"
+   ],
+   "cats": [
+    "lazer",
+    "valorizacao",
+    "aluguel"
+   ],
+   "objecoes": [
+    "BC tem movimento o ano todo ou só no verão?",
+    "Apartamento de frente pro mar em BC vale a pena?",
+    "A New Life também trabalha em Balneário Camboriú?"
+   ],
+   "melhor": [
+    "Quem sonha com apartamento de frente pro mar",
+    "Investidor de temporada em BC",
+    "Lead frio para puxar conversa sobre a virada"
+   ],
+   "msgs": [
+    {
+     "rot": "Frente pro mar",
+     "t": "Oi, {nome}, tudo bom? O palco da Shakira na virada 2026/27 de BC é maior que o de Copacabana, segundo o produtor. E quem tem apartamento de frente pro mar assiste aos fogos da própria varanda. Já imaginou passar uma virada assim?"
+    },
+    {
+     "rot": "Movimento",
+     "t": "{nome}, olha a dimensão: numa virada comum, a Praia Central de BC já recebe cerca de 1 milhão de pessoas. Pra de 2026/27, com Shakira, a estimativa da prefeita é de 1,5 a 2 milhões. O vídeo mostra o palco. Você já viu essa festa de perto?"
+    },
+    {
+     "rot": "Curiosidade",
+     "t": "Fala, {nome}! Segundo a produção, o primeiro show de Réveillon da carreira da Shakira é o da virada 2026/27, em Balneário Camboriú, num palco da altura de um prédio de 8 andares. Já tinha visto o tamanho dele?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Sem compromisso nenhum: separei um vídeo do palco da Shakira na virada 2026/27 de BC, com mais de 600 m² de telão 😊 Você gosta de Ano-Novo com festa grande ou mais sossegado?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "Varanda",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo do palco da Shakira na virada de Balneário Camboriú. Segundo o produtor, é maior que o de Copacabana, com a altura de um prédio de oito andares. Agora imagina assistir aos fogos da varanda, de frente pro mar, todo fim de ano. A gente também trabalha com apartamento em Balneário, viu? Me conta o que achou."
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? É rapidinho. Vi um vídeo do palco da Shakira aqui em Balneário Camboriú e achei impressionante, tem mais de seiscentos metros quadrados de telão. Não é cobrança nenhuma, tá? Assiste quando der e me fala, você curte Ano-Novo com festa grande?"
+    }
+   ],
+   "aviso": "A comparação com Copacabana é do produtor do show, e 'primeiro Réveillon da carreira' é segundo a produção; diga sempre de quem é a informação. Evento da virada 2026/27: depois de janeiro, fale no passado.",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/shakira_palco_maior_copacabana.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/shakira_palco_maior_copacabana.jpg"
+  },
+  {
+   "slug": "roda_itapema_40m_pra_baixo",
+   "dur": "1:01",
+   "titulo": "Roda-gigante de Itapema: 40 m pra baixo da areia",
+   "resumo": "Mostra a roda-gigante nova de Itapema, colada no Píer Oporto, na Meia Praia: 60 metros pra cima e 150 estacas descendo até 40 metros no chão para segurar 246 toneladas. Segundo a operadora, ela é tão equilibrada que gira na mão, e tem 30 cabines com ar-condicionado e 18 minutos de vista do mar. Termina com um cartão-postal novo na porta de casa para quem mora na Meia Praia.",
+   "dados": [
+    "60 metros pra cima e 150 estacas descendo até 40 metros no chão",
+    "2,7 mil m³ de concreto na base para segurar cerca de 246 toneladas",
+    "30 cabines com ar-condicionado, para até 6 pessoas, e cerca de 18 minutos de vista do mar",
+    "Funciona das 9h às 21h, com show de luzes todos os dias às 20h"
+   ],
+   "cats": [
+    "lazer",
+    "valorizacao",
+    "familia"
+   ],
+   "objecoes": [
+    "O que tem de novo na Meia Praia?",
+    "Itapema tem atração o ano todo?",
+    "Morar na Meia Praia vale a pena?"
+   ],
+   "melhor": [
+    "Quem mora ou quer morar na Meia Praia",
+    "Família com filhos que busca lazer perto de casa",
+    "Lead frio para puxar conversa leve"
+   ],
+   "msgs": [
+    {
+     "rot": "Meia Praia",
+     "t": "Oi, {nome}, tudo bom? A Meia Praia ganhou um cartão-postal novo: a roda-gigante colada no Píer Oporto, com 60 metros de altura, 30 cabines com ar-condicionado e uns 18 minutos de vista do mar. Já imaginou isso na porta de casa?"
+    },
+    {
+     "rot": "Curiosidade da obra",
+     "t": "{nome}, olha que curioso: a parte mais impressionante da roda-gigante de Itapema ninguém vê. São 150 estacas descendo até 40 metros no chão pra segurar cerca de 246 toneladas. O vídeo mostra tudo. Sabia disso?"
+    },
+    {
+     "rot": "Família",
+     "t": "Fala, {nome}! Passeio novo pra família em Itapema: a roda-gigante da Meia Praia funciona das 9h às 21h, com show de luzes todo dia às 20h. Seus filhos iam adorar, né?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Sem papo de imóvel: segundo a operadora, a roda-gigante nova de Itapema é tão equilibrada que dá pra girar na mão 😊 O vídeo é curtinho. Você subiria?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "Cartão-postal",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo da roda-gigante nova de Itapema, lá no Píer Oporto, na Meia Praia. São 60 metros pra cima, mas o mais impressionante tá embaixo da areia, sabe? Cento e cinquenta estacas descendo até 40 metros. E lá em cima são uns 18 minutos de vista do mar. Pra quem mora na Meia Praia, é um cartão-postal novo na porta de casa. Me fala o que achou."
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? É rapidinho, não é cobrança nenhuma. Vi um vídeo da roda-gigante nova aqui de Itapema e lembrei de você. Tem cabine com ar-condicionado e show de luzes todo dia de noite. Assiste quando der e me conta, você teria coragem de subir?"
+    }
+   ],
+   "aviso": "'Prédio de 13 andares' e '200 carros' são comparações da própria New Life, não dados oficiais. A abertura ao público estava marcada para terça, 22/12/2026, às 9h: não use 'abre nesta terça' nas mensagens.",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/roda_itapema_40m_pra_baixo.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/roda_itapema_40m_pra_baixo.jpg"
+  },
+  {
+   "slug": "nova_cidade_golfe_nadal_vizinha",
+   "dur": "1:06",
+   "titulo": "Golfe aceso à noite a 9 km da Meia Praia",
+   "resumo": "Mostra o golfe de nove buracos iluminado em Porto Belo, vizinha de Itapema, apresentado como o primeiro iluminado da América Latina e início de um complexo de alto padrão em fases até 2040. O projeto prevê centro de tênis com a marca do Rafael Nadal e praia artificial com ondas de até 2 metros. Termina mostrando Itapema com a praia na porta e, a uns 9 km, golfe, tênis e ondas.",
+   "dados": [
+    "Golfe de nove buracos com luz para jogar à noite, apresentado como o primeiro iluminado da América Latina",
+    "Fica em Porto Belo, a uns 9 km da Meia Praia, num complexo em fases até 2040",
+    "Projeto prevê centro de tênis com a marca do Rafael Nadal, com 17 quadras",
+    "Praia artificial prevista, com piscina de ondas de até 2 metros"
+   ],
+   "cats": [
+    "lazer",
+    "valorizacao",
+    "familia"
+   ],
+   "objecoes": [
+    "A região atrai público de alto padrão?",
+    "Tem lazer além da praia perto de Itapema?",
+    "Itapema vai continuar se valorizando?"
+   ],
+   "melhor": [
+    "Cliente de alto padrão que pratica esporte",
+    "Investidor atento a novos polos de lazer",
+    "Família que quer praia e esporte perto de casa"
+   ],
+   "msgs": [
+    {
+     "rot": "Alto padrão",
+     "t": "Oi, {nome}, tudo bom? A uns 9 km da Meia Praia, em Porto Belo, já funciona um golfe de nove buracos iluminado pra jogar de noite. E o projeto prevê centro de tênis com a marca do Rafael Nadal. Você pratica algum esporte?"
+    },
+    {
+     "rot": "Novo polo",
+     "t": "{nome}, olha que interessante: o complexo em Porto Belo, vizinha de Itapema, vai sendo entregue em fases até 2040 e já é chamado de nova cidade. O projeto prevê até praia artificial com ondas de até 2 metros. O vídeo mostra tudo. Já tinha ouvido falar?"
+    },
+    {
+     "rot": "Praia e esporte",
+     "t": "Fala, {nome}! Você trocaria uma tarde de praia por uma partida de golfe à noite? Em Itapema dá pra ter os dois: a praia na porta e, a uns 9 km, golfe iluminado. Qual seria a sua escolha?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Separei um vídeo curtinho, sem compromisso: golfe aceso à noite a 9 km da Meia Praia, apresentado como o primeiro iluminado da América Latina 😊 Depois me conta o que achou?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "Golfe à noite",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo bem diferente. Aqui do lado, em Porto Belo, a uns nove quilômetros da Meia Praia, já tem um golfe iluminado pra jogar de noite. E o projeto ainda prevê centro de tênis do Nadal e até piscina de ondas. Pra quem mora em Itapema, é a praia na porta e tudo isso pertinho. Dá uma olhada e me fala, faz sentido pra você?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Olha, não é cobrança nenhuma, tá? Vi um vídeo de um golfe que acende à noite aqui pertinho de Itapema e achei bem curioso. Assiste quando der. E aí, como andam os planos por aí?"
+    }
+   ],
+   "aviso": "Só o golfe já funciona; centro de tênis, praia artificial e expansão são previsões do projeto. Fale sempre como 'o projeto prevê'.",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/nova_cidade_golfe_nadal_vizinha.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/nova_cidade_golfe_nadal_vizinha.jpg"
+  },
+  {
+   "slug": "itapema_neve_600_na_avenida",
+   "dur": "1:01",
+   "titulo": "Neve no fim do desfile de Natal de Itapema",
+   "resumo": "Mostra o desfile de Natal de Itapema na Avenida Nereu Ramos, na Meia Praia, que foi mantido depois de uma chuva forte e terminou com neve artificial sobre o público, com as calçadas tomadas. São cerca de 600 participantes da cidade e 28 alas com 5 carros alegóricos. Termina com o Natal de quem mora aqui: de bermuda, com o mar do lado e o desfile perto de casa.",
+   "dados": [
+    "Desfile mantido depois da chuva forte, terminando com neve artificial sobre o público",
+    "Cerca de 600 participantes, de bebês a idosos com mais de 80 anos",
+    "Eram 17 alas no ano passado; neste ano são 28, com 5 carros alegóricos",
+    "Mais dois desfiles de graça: 27/12 na Meia Praia e 29/12 no Centro"
+   ],
+   "cats": [
+    "familia",
+    "cultura",
+    "lazer"
+   ],
+   "objecoes": [
+    "Como é o fim de ano em Itapema pra quem mora?",
+    "Itapema tem vida de cidade ou é só praia?",
+    "É um bom lugar pra criar os filhos?"
+   ],
+   "melhor": [
+    "Família com filhos que pensa em se mudar",
+    "Quem quer morar na Meia Praia ou no Centro",
+    "Lead frio para puxar conversa de fim de ano"
+   ],
+   "msgs": [
+    {
+     "rot": "Natal em família",
+     "t": "Oi, {nome}, tudo bom? Olha o Natal de quem mora em Itapema: desfile na Avenida Nereu Ramos, com cerca de 600 participantes da cidade e neve artificial no final. De bermuda, com o mar do lado. Já imaginou passar o Natal assim?"
+    },
+    {
+     "rot": "Cidade viva",
+     "t": "{nome}, o desfile de Natal de Itapema cresceu: eram 17 alas no ano passado, neste ano são 28, com 5 carros alegóricos. E quem desfila é gente daqui, de bebê a idoso com mais de 80 anos. O vídeo é lindo. Você já viu?"
+    },
+    {
+     "rot": "Morar perto",
+     "t": "Fala, {nome}! Choveu forte, mas o desfile de Natal de Itapema foi mantido e as calçadas ficaram tomadas. Pra quem mora na Meia Praia ou no Centro, é o desfile perto de casa. Quer que eu te mostre opções por ali?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Hoje é só um vídeo leve, sem papo de imóvel: neve caindo numa avenida de praia, no calor de dezembro, aqui em Itapema 😊 Você já tinha visto um Natal assim?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "Natal de quem mora aqui",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo do desfile de Natal aqui de Itapema. Choveu forte antes, mas o desfile foi mantido e terminou com neve artificial caindo no público, acredita? São umas 600 pessoas da cidade desfilando, de bebê a vovô. É o Natal de quem mora aqui, de bermuda e com o mar do lado. Dá uma olhada e me conta o que achou."
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? É rapidinho. Vi o vídeo do desfile de Natal de Itapema, com neve artificial no final, em pleno calor de dezembro, e quis te mandar. Não é cobrança nenhuma, viu? Assiste quando der e me conta, como é o Natal aí na sua família?"
+    }
+   ],
+   "aviso": "As datas (27/12 e 29/12/2026) envelhecem: depois do dia 29, não convide para os desfiles, fale só do Natal na cidade.",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/itapema_neve_600_na_avenida.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/itapema_neve_600_na_avenida.jpg"
+  },
+  {
+   "slug": "elevador_senna_bolt_sc",
+   "dur": "1:03",
+   "titulo": "Elevador em BC quase no tempo do Usain Bolt",
+   "resumo": "Compara o recorde de Usain Bolt com os elevadores do Senna Tower, em Balneário Camboriú, torre projetada para ser o prédio residencial mais alto do mundo. Segundo a construtora, serão 7 elevadores de até 10 metros por segundo, os mais rápidos da América Latina. Termina mostrando que Itapema fica a uns 20 km dali, no mesmo mar, com a orla da Meia Praia.",
+   "dados": [
+    "7 elevadores de até 10 metros por segundo, ou 36 km/h, segundo a construtora",
+    "Promessa de ir do térreo ao topo em menos de 1 minuto",
+    "O mais rápido funcionando hoje na América Latina chega a 8 metros por segundo",
+    "Itapema fica a uns 20 km dali, no mesmo mar"
+   ],
+   "cats": [
+    "valorizacao",
+    "cultura",
+    "frio"
+   ],
+   "objecoes": [
+    "Essa região tem mesmo projeto de nível mundial?",
+    "Itapema fica perto de Balneário Camboriú?",
+    "Por que essa costa chama tanta atenção?"
+   ],
+   "melhor": [
+    "Investidor que acompanha grandes projetos",
+    "Quem gosta de engenharia e arquitetura",
+    "Lead frio, pra puxar conversa com curiosidade"
+   ],
+   "msgs": [
+    {
+     "rot": "Projeto que põe no mapa",
+     "t": "Oi, {nome}, tudo bom? O Senna Tower, em Balneário Camboriú, foi projetado pra ser o prédio residencial mais alto do mundo. E a uns 20 km dali, no mesmo mar, está Itapema. Você já conhecia esse projeto?"
+    },
+    {
+     "rot": "Curiosidade de engenharia",
+     "t": "{nome}, olha que curioso: segundo a construtora, os elevadores do Senna Tower vão subir até 10 metros por segundo, os mais rápidos da América Latina. O vídeo compara com o Usain Bolt. Você teria coragem de subir?"
+    },
+    {
+     "rot": "BC e Itapema",
+     "t": "Fala, {nome}! Entre Balneário Camboriú e Itapema são uns 20 km, no mesmo mar. Esse vídeo mostra um projeto que põe essa costa no radar do mundo. Qual das duas cidades tem mais a sua cara?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Hoje é só uma curiosidade, sem compromisso: 100 metros em 10 segundos, quase o tempo do Usain Bolt. Só que quem corre é um elevador, aqui em SC 😊 Já tinha ouvido falar?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "Costa no radar do mundo",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo bem curioso. Sabe o Senna Tower, em Balneário Camboriú? Ele foi projetado pra ser o prédio residencial mais alto do mundo, e a promessa é o elevador ir do térreo ao topo em menos de um minuto. E Itapema fica a uns vinte quilômetros dali, no mesmo mar. Dá uma olhada e me fala, você já conhecia esse projeto?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? É rapidinho, não é cobrança nenhuma. Vi um vídeo de um elevador aqui de Santa Catarina que vai ser quase tão rápido quanto o Usain Bolt, acredita? Achei curioso e quis te mandar. Assiste quando der e me conta, você subiria?"
+    }
+   ],
+   "aviso": "Prédio em construção: velocidade, tempo e recorde são do anúncio da construtora e da fabricante. Diga sempre 'segundo a construtora' e 'projetado para ser', nunca como fato pronto. O Senna Tower fica em Balneário Camboriú, não em Itapema.",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/elevador_senna_bolt_sc.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/elevador_senna_bolt_sc.jpg"
+  },
+  {
+   "slug": "itapema_14h_de_sol_boston_9",
+   "dur": "1:01",
+   "titulo": "Quase 14 horas de sol em Itapema, 9 em Boston",
+   "resumo": "Compara a luz do dia 21 de dezembro, começo do verão no Hemisfério Sul: quase 14 horas de sol em Itapema e 9 em Boston. Explica que a diferença vem da inclinação da Terra e mostra também Orlando, Lisboa e Londres. Termina com a ideia de que, para quem mora fora, um apartamento em Itapema é esse verão esperando todo ano, quando lá é inverno.",
+   "dados": [
+    "Em 21 de dezembro, Itapema teve sol das 5h17 às 19h08: 13h51 de luz",
+    "No mesmo dia, Boston teve cerca de 9 horas de sol",
+    "Orlando teve pouco mais de 10 horas; em Londres, o sol se pôs antes das 4h da tarde",
+    "O verão no Hemisfério Sul vai até 20 de março"
+   ],
+   "cats": [
+    "exterior",
+    "lazer",
+    "frio"
+   ],
+   "objecoes": [
+    "Vale a pena ter um apartamento no Brasil morando fora?",
+    "Em que época do ano eu aproveitaria mais?"
+   ],
+   "melhor": [
+    "Brasileiro que mora nos EUA ou na Europa",
+    "Quem sente falta do verão brasileiro",
+    "Lead frio que mora fora"
+   ],
+   "msgs": [
+    {
+     "rot": "Quem mora fora",
+     "t": "Oi, {nome}, tudo bom? No dia 21 de dezembro, Itapema teve quase 14 horas de sol. Boston, só 9. Pra quem mora fora, um apartamento aqui é esse verão te esperando todo ano. Você costuma vir pro Brasil em que época?"
+    },
+    {
+     "rot": "Fim de tarde na areia",
+     "t": "{nome}, uma coisa boa do verão em Itapema: em 21 de dezembro o sol se pôs só às 19h08. Dá pra sair do trabalho e ainda pegar o fim da tarde na areia. Já imaginou essa rotina?"
+    },
+    {
+     "rot": "Fugir do inverno",
+     "t": "Fala, {nome}! Quando é inverno nos Estados Unidos e na Europa, aqui é verão. Esse vídeo compara as horas de sol de Itapema com Boston, Orlando, Lisboa e Londres. Você é mais do calor ou do frio?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Sem papo de imóvel, só uma curiosidade: no mesmo dia, Itapema teve quase 14 horas de sol e Boston, 9. O vídeo explica por quê ☀️ Quantas horas de sol tem aí onde você está?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "Verão esperando",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo que mostra uma diferença bem legal. No dia vinte e um de dezembro, Itapema teve quase catorze horas de sol, e Boston teve nove. Pra quem mora fora, ter um apartamento aqui é ter esse verão esperando todo ano, justo quando lá é inverno, sabe? Dá uma olhada e me fala, em que época você costuma vir pro Brasil?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Não é cobrança nenhuma, viu? Vi um vídeo que explica por que aqui em Itapema o sol fica muito mais tempo no céu em dezembro do que lá em Boston ou em Londres. Achei bem curioso. Assiste quando der e me conta, como tá o tempo por aí?"
+    }
+   ],
+   "aviso": "Os horários são do dia 21/12/2026, e o vídeo diz 'hoje'. Ao mandar em outra data, fale 'no dia 21 de dezembro'. Confirme onde o cliente mora antes de falar em inverno.",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/itapema_14h_de_sol_boston_9.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/itapema_14h_de_sol_boston_9.jpg"
+  },
+  {
+   "slug": "sc_1_selo_arte_queijo",
+   "dur": "1:05",
+   "titulo": "SC lidera o Brasil no selo da comida artesanal",
+   "resumo": "Mostra que Santa Catarina é o 1º lugar do Brasil no Selo ARTE, do Ministério da Agricultura, com 655 produtos artesanais, à frente de São Paulo e de Minas Gerais. Explica que o selo permite vender a comida feita pela família no país inteiro e cita o queijo serrano e a linguiça Blumenau. Termina em Itapema, de frente pro mar, com o vale e a serra a uma viagem de carro.",
+   "dados": [
+    "SC tem 655 produtos com o Selo ARTE, o 1º lugar do Brasil",
+    "São Paulo tem 613 e Minas Gerais, 551, somando queijo, mel e embutidos",
+    "O selo deixa a comida feita pela família ser vendida no Brasil inteiro, com fiscalização",
+    "Na lista estão o queijo serrano, a linguiça Blumenau, de Pomerode, e o mel de jataí"
+   ],
+   "cats": [
+    "cultura",
+    "exterior",
+    "frio"
+   ],
+   "objecoes": [
+    "O que Santa Catarina tem além da praia?",
+    "Como é a qualidade de vida em SC?",
+    "Dá pra aproveitar serra e mar no mesmo lugar?"
+   ],
+   "melhor": [
+    "Quem mora fora e sente falta da comida de casa",
+    "Cliente que valoriza tradição e família",
+    "Lead frio, pra puxar conversa leve"
+   ],
+   "msgs": [
+    {
+     "rot": "Curiosidade do ranking",
+     "t": "Oi, {nome}, tudo bom? Quando se fala em queijo, todo mundo pensa em Minas. Mas no selo nacional da comida artesanal, que soma queijo, mel e embutidos, o 1º lugar é Santa Catarina, com 655 produtos. Você sabia dessa?"
+    },
+    {
+     "rot": "Gosto de casa",
+     "t": "{nome}, pra quem mora longe, esse vídeo dá até fome: queijo serrano, linguiça Blumenau, mel de jataí, tudo feito em Santa Catarina. É o gosto de casa. Qual comida daqui você mais gosta?"
+    },
+    {
+     "rot": "Mar, vale e serra",
+     "t": "Fala, {nome}! Uma coisa boa de Itapema: o mar fica na frente, e o vale e a serra, a uma viagem de carro. Esse vídeo mostra as comidas artesanais que saem de lá. Você é mais de praia ou de serra?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Hoje é só uma pergunta leve, sem papo de imóvel: qual estado lidera o selo da comida artesanal no Brasil? Dica: não é Minas 🧀 O vídeo conta. Qual você chutaria?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "Gosto de casa",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo gostoso de assistir. Ele mostra que Santa Catarina é o primeiro lugar do Brasil no selo da comida artesanal, sabe? Tem queijo serrano, linguiça Blumenau, até mel de abelha sem ferrão. E Itapema fica de frente pro mar, com a serra a uma viagem de carro. Me conta, qual comida daqui você mais gosta?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Olha, não é sobre negócio, tá? Vi um vídeo de um ranking de comida artesanal em que Santa Catarina ficou na frente de todo mundo, até de Minas, acredita? Achei curioso e quis te mandar. Assiste quando der e depois me fala se você já sabia."
+    }
+   ],
+   "aviso": "O ranking é do número de produtos com o Selo ARTE (queijo, mel e embutidos somados), não só de queijo. Não diga que SC é o maior produtor de queijo do Brasil, e fale de Minas com carinho.",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/sc_1_selo_arte_queijo.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/sc_1_selo_arte_queijo.jpg"
+  },
+  {
+   "slug": "itapema_podio_carros_eletricos",
+   "dur": "1:03",
+   "titulo": "Itapema no pódio dos carros elétricos de SC",
+   "resumo": "Mostra que elétricos e híbridos, somados, são proporcionalmente mais comuns em Itapema do que em Florianópolis: a segunda maior proporção do estado. Contando só os 100% elétricos, Itapema fica em 3º lugar entre 295 cidades. Termina com uma dica para quem compra na planta: a garagem também entra na escolha, e vale perguntar se a vaga prevê ponto de recarga.",
+   "dados": [
+    "Elétricos e híbridos somam 3,74% da frota de Itapema; em Florianópolis, 3,29%",
+    "É cerca de 1 a cada 27 veículos registrados na cidade",
+    "Só os 100% elétricos: 3º lugar entre as 295 cidades de SC, quase o triplo da média do estado",
+    "Balneário Camboriú, Itapema, Porto Belo e Bombinhas estão entre as 10 primeiras"
+   ],
+   "cats": [
+    "gestao",
+    "valorizacao",
+    "frio"
+   ],
+   "objecoes": [
+    "O prédio vai ter ponto de recarga pro meu carro?",
+    "O que perguntar antes de comprar na planta?",
+    "Itapema acompanha as novidades?"
+   ],
+   "melhor": [
+    "Quem tem ou pensa em ter carro elétrico",
+    "Cliente que está escolhendo apartamento na planta",
+    "Lead frio que gosta de tecnologia"
+   ],
+   "msgs": [
+    {
+     "rot": "Dica pra quem compra na planta",
+     "t": "Oi, {nome}, tudo bom? Uma dica pra quem olha apartamento na planta: pergunte se a vaga prevê ponto de recarga pra carro elétrico. Em Itapema, eles já são bem comuns. Isso pesaria na sua escolha?"
+    },
+    {
+     "rot": "Cidade no pódio",
+     "t": "{nome}, olha que curioso: Itapema é a 3ª cidade de Santa Catarina com maior proporção de carros 100% elétricos, entre 295. O vídeo mostra a região no mapa. Você teria um elétrico?"
+    },
+    {
+     "rot": "Garagem na escolha",
+     "t": "Fala, {nome}! Carro elétrico é que nem celular: dá pra carregar enquanto você dorme. Por isso a garagem também entra na escolha do apartamento. O que não pode faltar numa garagem pra você?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Hoje é só uma curiosidade, sem compromisso: tem um tipo de carro que é mais comum em Itapema do que na capital de SC, em proporção 🚗 O vídeo conta qual. Você arrisca um palpite?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "Garagem também conta",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo curioso sobre Itapema. Proporcionalmente, tem mais carro elétrico e híbrido aqui do que em Florianópolis, sabia? E ele dá uma dica boa pra quem compra na planta: perguntar antes se a vaga prevê ponto de recarga. Pouca gente lembra disso. Me fala, isso faria diferença pra você?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? É rapidinho, não é cobrança nenhuma. Vi um vídeo mostrando que Itapema tá no pódio dos carros elétricos de Santa Catarina e achei bem interessante. Assiste quando der e me conta, seu próximo carro vai ser elétrico ou a combustão mesmo?"
+    }
+   ],
+   "aviso": "É proporção da frota, não quantidade: em número de carros, Florianópolis tem mais. Não prometa ponto de recarga em nenhum prédio sem conferir o memorial descritivo do empreendimento.",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/itapema_podio_carros_eletricos.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/itapema_podio_carros_eletricos.jpg"
+  },
+  {
+   "slug": "concurso_itapema_imagem_livre",
+   "dur": "1:02",
+   "titulo": "Concurso em Itapema: 77 vagas e até R$ 12.308",
+   "resumo": "Apresenta o concurso da Prefeitura de Itapema, com 77 vagas imediatas e cadastro reserva, com carteira assinada. Mostra os maiores salários, como o de contador e o de médico especialista, e que a prova está marcada para 21 de fevereiro, em Itapema. Termina com a rotina de quem passa: o mar perto de casa, faltando só escolher onde morar.",
+   "dados": [
+    "77 vagas imediatas e cadastro reserva, com carteira assinada",
+    "Maior salário: contador, R$ 12.308; médico especialista, R$ 9.603 por 20 horas na semana",
+    "Inscrições de 15/12/2026 a 21/01/2027, só em concursos.furb.br",
+    "Prova marcada para 21/02/2027, em Itapema"
+   ],
+   "cats": [
+    "familia",
+    "gestao",
+    "frio"
+   ],
+   "objecoes": [
+    "Tem trabalho em Itapema pra quem quer se mudar?",
+    "Dá pra viver em Itapema o ano todo?",
+    "Do que eu viveria se fosse morar na praia?"
+   ],
+   "melhor": [
+    "Quem quer se mudar e depende de emprego",
+    "Profissional de saúde, engenharia, contabilidade ou educação",
+    "Lead frio que sonha em morar na praia"
+   ],
+   "msgs": [
+    {
+     "rot": "Trabalho na praia",
+     "t": "Oi, {nome}, tudo bom? A Prefeitura de Itapema fez um concurso com 77 vagas, carteira assinada e salário de até R$ 12.308. As inscrições vão até 21/01/2027. Você conhece alguém que gostaria de trabalhar perto do mar?"
+    },
+    {
+     "rot": "Pra mandar adiante",
+     "t": "{nome}, sabe aquela pessoa que vive dizendo que um dia vai morar na praia? Esse vídeo é pra ela: concurso em Itapema, com vaga de nível fundamental a superior e inscrição até 21/01/2027. Quem vem à sua cabeça?"
+    },
+    {
+     "rot": "Mudança com emprego",
+     "t": "Fala, {nome}! Pra quem pensa em morar em Itapema, trabalho costuma ser a primeira pergunta. Esse vídeo mostra um concurso da prefeitura com 77 vagas e prova marcada para 21/02/2027. Trabalho pesaria na sua decisão?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Sem papo de imóvel: separei um vídeo sobre o concurso da Prefeitura de Itapema, com 77 vagas. Vai que interessa a você ou a alguém da família 😊 Quer que eu te passe o site da inscrição?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "Trabalho e mar",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo sobre o concurso da Prefeitura de Itapema. São setenta e sete vagas, com carteira assinada, e a inscrição vai até vinte e um de janeiro de 2027. Muita gente sonha em morar na praia e a dúvida é o trabalho, né? Dá uma olhada e me fala, você conhece alguém que ia gostar dessa notícia?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? É rapidinho, não é cobrança nenhuma. Vi que a Prefeitura de Itapema fez um concurso, com vaga de vários níveis, e quis te mandar o vídeo. Vai que serve pra você ou pra alguém da família. Lê o edital com calma, tá? E me conta, você moraria na praia?"
+    }
+   ],
+   "aviso": "Vence rápido: as inscrições terminam em 21/01/2027 e a prova é em 21/02/2027. Depois de 21/01, não mande como oportunidade aberta. Peça para a pessoa conferir o edital em concursos.furb.br, que é o que vale.",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/concurso_itapema_imagem_livre.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/concurso_itapema_imagem_livre.jpg"
+  },
+  {
+   "slug": "corrida_los_angeles_comeca_itapema",
+   "dur": "1:07",
+   "titulo": "A corrida para Los Angeles 2028 começou em Itapema",
+   "resumo": "Conta que o torneio do Circuito Mundial de vôlei de praia na Meia Praia, em dezembro, foi o primeiro grande evento a somar pontos no Ranking Olímpico para Los Angeles 2028. O Circuito Mundial já veio 7 vezes para Itapema, e no Brasil só o Rio recebeu mais. Termina com a mesma areia de quem mora e investe na cidade.",
+   "dados": [
+    "Primeiro grande evento a somar pontos no Ranking Olímpico, que decide 14 das 24 vagas de cada gênero",
+    "7ª vez do Circuito Mundial em Itapema; no Brasil, só o Rio recebeu mais etapas",
+    "80 duplas inscritas, com medalhistas olímpicas e campeãs mundiais",
+    "Antes desta edição, duplas brasileiras venceram 7 dos 12 torneios disputados aqui"
+   ],
+   "cats": [
+    "lazer",
+    "cultura",
+    "frio"
+   ],
+   "objecoes": [
+    "O que acontece em Itapema além do verão?",
+    "A Meia Praia é conhecida fora do Brasil?",
+    "Itapema tem estrutura pra evento grande?"
+   ],
+   "melhor": [
+    "Quem gosta de esporte e vida ao ar livre",
+    "Cliente de olho na Meia Praia",
+    "Lead frio, pra puxar conversa leve"
+   ],
+   "msgs": [
+    {
+     "rot": "Quem gosta de esporte",
+     "t": "Oi, {nome}, tudo bom? Sabia que a corrida do vôlei de praia pras Olimpíadas de Los Angeles começou na Meia Praia, em Itapema? Foi o primeiro grande evento a somar pontos no ranking olímpico. Você curte vôlei?"
+    },
+    {
+     "rot": "Meia Praia no mundo",
+     "t": "{nome}, olha que legal: o Circuito Mundial de vôlei de praia já veio 7 vezes pra Itapema. No Brasil, só o Rio recebeu mais. É a mesma areia de quem mora na Meia Praia. Você já conhece essa praia?"
+    },
+    {
+     "rot": "Rotina de praia",
+     "t": "Fala, {nome}! Já imaginou ter perto de casa a areia que recebe medalhista olímpica e campeã mundial? É assim em Itapema, na Meia Praia. O vídeo conta a história. Que esporte você faria na praia?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Hoje é só uma curiosidade, sem compromisso: o caminho do vôlei de praia pra Los Angeles 2028 começou numa praia de Santa Catarina 🏐 O vídeo mostra qual. Vai torcer pelo Brasil?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "A areia da Meia Praia",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo bem legal. Sabe as Olimpíadas de Los Angeles? A corrida do vôlei de praia começou aqui em Itapema, na Meia Praia. O Circuito Mundial já veio sete vezes pra cá, e no Brasil só o Rio recebeu mais. É a mesma areia de quem mora aqui, né? Me conta, você gosta de esporte na praia?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Não é sobre negócio, tá? Vi um vídeo contando que o caminho do vôlei de praia pras Olimpíadas começou aqui em Itapema, com dupla do mundo inteiro na areia. Achei bem bacana e quis te mandar. Assiste quando der e me fala, você curte vôlei?"
+    }
+   ],
+   "aviso": "O torneio foi de 9 a 13 de dezembro de 2026: fale no passado. Os '7 títulos em 12 torneios' contam só até antes desta edição; o vídeo não diz quem venceu em 2026.",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/corrida_los_angeles_comeca_itapema.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/corrida_los_angeles_comeca_itapema.jpg"
+  },
+  {
+   "slug": "floripa_joinville_cidades_mais_produtivas",
+   "dur": "1:01",
+   "titulo": "As 2 cidades mais produtivas do Brasil são de SC",
+   "resumo": "Mostra que Florianópolis e Joinville ficaram em 1º e 2º lugar no índice de cidades produtivas da Adobe, que comparou 50 cidades grandes, com São Paulo em 26º. Explica que o índice mede as condições para trabalhar, como escritórios, internet, ar limpo e trânsito. Termina com Itapema entre as duas, pela BR-101, com o mar na porta de casa.",
+   "dados": [
+    "Florianópolis em 1º, com 75,7 pontos de 100, e Joinville em 2º, com 66,7",
+    "São Paulo ficou em 26º e o Rio em 32º, entre 50 cidades",
+    "O índice mede as condições para trabalhar: escritórios, vagas, internet, ar limpo e trânsito",
+    "Itapema fica a cerca de 70 km de Florianópolis e 110 km de Joinville"
+   ],
+   "cats": [
+    "gestao",
+    "familia",
+    "frio"
+   ],
+   "objecoes": [
+    "Dá pra trabalhar bem morando no litoral de SC?",
+    "Itapema fica longe dos grandes centros?",
+    "Por que tanta gente escolhe Santa Catarina?"
+   ],
+   "melhor": [
+    "Quem trabalha remoto ou tem empresa",
+    "Cliente que compara SC com São Paulo ou Rio",
+    "Lead frio, pra puxar conversa com curiosidade"
+   ],
+   "msgs": [
+    {
+     "rot": "Trabalho e praia",
+     "t": "Oi, {nome}, tudo bom? As duas primeiras no índice de cidades produtivas da Adobe são de Santa Catarina: Florianópolis e Joinville. E Itapema fica entre as duas, com o mar na porta de casa. Você trabalharia daqui?"
+    },
+    {
+     "rot": "Entre as duas",
+     "t": "{nome}, olha a localização de Itapema: cerca de 70 km de Florianópolis e 110 km de Joinville, pela BR-101. O vídeo mostra por que essas duas lideram um ranking nacional. Você já conhece essa região?"
+    },
+    {
+     "rot": "Condições pra trabalhar",
+     "t": "Fala, {nome}! Um índice da Adobe olhou internet, ar limpo, trânsito e escritórios em 50 cidades grandes do Brasil. As duas primeiras são de SC. Na hora de escolher onde morar, o que pesa mais pra você?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Só uma curiosidade, sem compromisso: qual é a cidade mais produtiva do Brasil, segundo um índice da Adobe? Dica: não é São Paulo 😊 A resposta tá no vídeo. Qual você chutaria?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "Perto de tudo",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo interessante. Saiu um índice da Adobe sobre as cidades com melhores condições pra trabalhar, e as duas primeiras do Brasil são daqui de Santa Catarina, Florianópolis e Joinville. E Itapema fica bem entre elas, com o mar na porta de casa. Dá uma olhada e me fala, você se vê trabalhando perto da praia?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? É rapidinho, não é cobrança nenhuma. Vi um ranking das cidades mais produtivas do Brasil e a primeira não é São Paulo, acredita? Achei curioso e quis te mandar. Assiste quando der e me conta se você acertou qual era."
+    }
+   ],
+   "aviso": "O índice é da Adobe e mede condições para trabalhar, não PIB nem quanto cada um trabalha. Só entram cidades com mais de 480 mil moradores: Itapema não foi avaliada, então não diga que ela está no ranking.",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/floripa_joinville_cidades_mais_produtivas.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/floripa_joinville_cidades_mais_produtivas.jpg"
+  },
+  {
+   "slug": "sc_cresce_3_brasil_2",
+   "dur": "1:05",
+   "titulo": "SC cresceu 3% em 12 meses; o Brasil, 2%",
+   "resumo": "Mostra a estimativa do governo do estado: Santa Catarina cresceu 3% em 12 meses, até setembro de 2026, contra 2% do Brasil. Explica que o setor de serviços, do comércio ao turismo, puxou o resultado e que o estado tem o menor desemprego do país. Termina com Itapema como o lugar para quem quer viver num estado que cresce, perto do mar.",
+   "dados": [
+    "SC cresceu 3% em 12 meses, até setembro de 2026; o Brasil, 2%",
+    "Serviços, do comércio ao turismo: 4,2% em SC contra 1,8% no Brasil",
+    "Menor desemprego do país: 2,2% no 3º trimestre, contra 5,2% no Brasil",
+    "Exportações do estado subiram 5,4% até outubro"
+   ],
+   "cats": [
+    "gestao",
+    "valorizacao",
+    "bolha"
+   ],
+   "objecoes": [
+    "A economia de SC é forte mesmo?",
+    "Vou encontrar trabalho se eu me mudar?",
+    "A região depende só do verão?"
+   ],
+   "melhor": [
+    "Investidor que olha economia antes de comprar",
+    "Quem pensa em se mudar e depende de emprego",
+    "Quem mora fora e acompanha o Brasil de longe"
+   ],
+   "msgs": [
+    {
+     "rot": "Economia do estado",
+     "t": "Oi, {nome}, tudo bom? Pra quem olha a economia antes de decidir: pela estimativa do governo do estado, Santa Catarina cresceu 3% em 12 meses, e o Brasil, 2%. O vídeo explica o motivo. Você acompanha esses números?"
+    },
+    {
+     "rot": "Emprego",
+     "t": "{nome}, olha esse dado: Santa Catarina tem o menor desemprego do Brasil, 2,2% no terceiro trimestre de 2026, contra 5,2% no país. Pra quem pensa em se mudar, isso conta bastante. Pesaria na sua decisão?"
+    },
+    {
+     "rot": "Quem mora fora",
+     "t": "Fala, {nome}! Pra quem acompanha o Brasil de longe, uma notícia boa: Santa Catarina cresceu acima da média do país, puxada por comércio e turismo. O vídeo é curtinho. Você pensa em voltar um dia?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Separei um vídeo bem curtinho, sem compromisso nenhum: ele mostra por que Santa Catarina cresceu mais que o Brasil nos 12 meses até setembro. Depois me conta o que achou?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "Estado que cresce",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo com uns números bem interessantes de Santa Catarina. Pela estimativa do governo do estado, a economia daqui cresceu três por cento em doze meses, e a do Brasil, dois. E o estado tem o menor desemprego do país. Lugar que cresce e emprega é onde muita gente quer viver, né? Me fala o que achou."
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Não é cobrança nenhuma, viu? Vi um vídeo que explica de um jeito simples por que Santa Catarina vem crescendo mais que a média do Brasil, e quis te mandar. Assiste quando der. E aí, como andam os planos?"
+    }
+   ],
+   "aviso": "Os 3% são estimativa do governo do estado; o IBGE só fecha o número dos estados com dois anos de atraso. Diga sempre 'pela estimativa'. É crescimento da economia, não valorização de imóvel: não prometa retorno.",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/sc_cresce_3_brasil_2.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/sc_cresce_3_brasil_2.jpg"
+  },
+  {
+   "slug": "santa_catarina_ganhou_mais_moradores_que_sao",
+   "dur": "0:56",
+   "titulo": "SC ganhou mais moradores que São Paulo em um ano",
+   "resumo": "Pergunta qual estado ganhou mais moradores que São Paulo em um ano só e revela que foi Santa Catarina, com o maior ganho do Brasil entre 2025 e 2026, segundo o IBGE. Mostra que Itapema já passa de 88 mil moradores. Termina com quem conhece SC num verão, volta no outro e um dia decide ficar.",
+   "dados": [
+    "SC ganhou 125.730 moradores entre 2025 e 2026, o maior ganho do Brasil",
+    "São Paulo ganhou 97.207 no mesmo período",
+    "Mais de 340 pessoas a mais por dia em SC",
+    "Itapema foi de 86.116 para 88.842 moradores em um ano"
+   ],
+   "cats": [
+    "familia",
+    "valorizacao",
+    "bolha"
+   ],
+   "objecoes": [
+    "Tem gente mesmo querendo morar em Itapema?",
+    "A procura é só no verão?",
+    "Será que eu me adapto morando em SC?"
+   ],
+   "melhor": [
+    "Família que pensa em se mudar pra SC",
+    "Investidor que quer entender a procura",
+    "Quem já passou férias na região"
+   ],
+   "msgs": [
+    {
+     "rot": "Pensando em mudar",
+     "t": "Oi, {nome}, tudo bom? Santa Catarina foi o estado que mais ganhou moradores no Brasil em um ano, segundo o IBGE: 125.730 pessoas a mais. Muita gente vem num verão e um dia decide ficar. Você se imagina morando aqui?"
+    },
+    {
+     "rot": "Procura",
+     "t": "{nome}, um número de quem olha Itapema como investimento: em um ano, a cidade foi de 86 mil para mais de 88 mil moradores, segundo o IBGE. O vídeo mostra o cenário do estado. Você busca pra morar ou pra investir?"
+    },
+    {
+     "rot": "Do verão à mudança",
+     "t": "Fala, {nome}! Quem vem pra Santa Catarina pelo verão descobre o resto do ano: trabalho, segurança e qualidade de vida. O vídeo mostra quanta gente fez essa escolha. O que mais te atrai por aqui?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? Hoje é só uma curiosidade, sem compromisso: qual estado ganhou mais moradores que São Paulo em um ano? O vídeo conta, e tem até número de Itapema 😊 Você arrisca um palpite?"
+    }
+   ],
+   "audios": [
+    {
+     "rot": "Um dia decide ficar",
+     "t": "Oi, {nome}, tudo bom? Te mandei um vídeo com um dado que me chamou a atenção. Santa Catarina ganhou mais moradores que São Paulo em um ano só, segundo o IBGE. E Itapema já passa de oitenta e oito mil. Muita gente conhece num verão, volta no outro e um dia decide ficar, sabe? Dá uma olhada e me fala, você se imagina morando por aqui?"
+    },
+    {
+     "rot": "Lead frio",
+     "t": "Oi, {nome}, tudo bem? É rapidinho, não é cobrança nenhuma. Vi um vídeo sobre o estado que mais ganhou morador no Brasil e achei bem interessante, porque é o nosso aqui. Assiste quando der e me conta, você já passou algum verão em Santa Catarina?"
+    }
+   ],
+   "aviso": "São estimativas do IBGE. O ganho soma nascimentos e mudanças: diga 'ganhou moradores', não que todos se mudaram para cá. Não use o número como promessa de valorização.",
+   "inedito": false,
+   "video": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/videos/santa_catarina_ganhou_mais_moradores_que_sao.mp4",
+   "capa": "https://jqtxxkwhzcmongayszgj.supabase.co/storage/v1/object/public/followup/capas/santa_catarina_ganhou_mais_moradores_que_sao.jpg"
+  },
+  {
    "slug": "de_onde_estao_vindo_as_pessoas_que",
    "dur": "1:15",
    "titulo": "De onde vêm os 500 mil que se mudaram para SC",
